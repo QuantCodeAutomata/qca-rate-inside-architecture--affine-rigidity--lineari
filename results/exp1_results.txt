@@ -1,0 +1,8 @@
+=== Experiment 1 Results ===
+case1: cost=-0.85866593, bound=-0.10963, certified=True
+case2: cost=-0.89110295, bound=-0.17409, certified=True
+case3: cost=-1.17704888, bound=-0.044262, certified=True
+classify(0.5,0.5)=sparse_comb_manipulable
+classify(0.5,1.0)=safe
+classify(0.3,0.3)=two_block_manipulable
+classify(0.7,1.5)=inconclusive

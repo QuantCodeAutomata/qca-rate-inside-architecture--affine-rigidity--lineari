@@ -1,0 +1,24 @@
+=== Experiment 6: Time-Inhomogeneous First-Order Memory ===
+
+--- Synthetic Safety Classification ---
+  safe_const: safe=True, c1_min=1.0000, c2_min=1.0000 (expected: safe)
+  safe_increasing_b: safe=True, c1_min=0.5556, c2_min=0.3333 (expected: safe)
+  unsafe_rho_neg: safe=False, c1_min=-1.0000, c2_min=-1.0000 (expected: unsafe_c2)
+  unsafe_b_decreasing_fast: safe=False, c1_min=-14.7781, c2_min=0.0000 (expected: unsafe_c1)
+  borderline: safe=True, c1_min=0.0000, c2_min=0.5000 (expected: borderline)
+
+--- Example 7.5 Witnesses ---
+  Case 1 (D=sin(pi*t), rho=-1/2, b=1): expected -1/4
+    cost_numerical = -0.250000
+    cost_from_identity = -0.250000
+    expected = -0.250000
+  Case 2 (D=sin(pi*t)*exp(-t), rho=-1, b=1):
+    cost_numerical = -0.196279
+    paper formula: -pi^2*(1-e^{-1})/(1+4*pi^2) = -0.154126
+
+--- Witness Demonstrations ---
+  c2<0 plateau witness: cost=-0.052500 (should be < 0), c2_min=-1.0000
+  c1<0 bump witness: cost=-0.055914 (should be < 0), c1_min=-14.7781
+
+--- Cost Identity Verification ---
+  Safe example cost identity residual: 0.00000000 (should be < 0.001)

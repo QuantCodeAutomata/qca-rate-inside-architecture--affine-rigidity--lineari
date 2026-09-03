@@ -1,0 +1,69 @@
+=== Experiment 9: Friction, Two-Block Phase, Block Complexity ===
+
+--- Critical Value ---
+  gamma* = 2 - log2(3) = 0.4150374993
+  Approx: 0.415 ≈ 0.415 ✓
+
+--- Superlinear Threshold delta_+(gamma) ---
+  gamma=0.200: delta_+ = 1.7736
+  gamma=0.300: delta_+ = 3.6678
+  gamma=0.400: delta_+ = 42.2643
+  gamma=0.405: delta_+ = 68.1548
+  gamma=0.425: delta_+ = inf
+  gamma=0.500: delta_+ = inf
+  gamma=0.700: delta_+ = inf
+
+--- Benchmark Constants ---
+  kappa_two_block = 0.0750707765
+  kappa_two_block_expected ≈ 0.0750707765001944
+  kappa_four_block = 0.076707903527771
+  kappa_four_block_expected ≈ 0.0767079035277706
+  kappa_* = 0.088133130096139
+  C_* = 11.3464709458
+  10448/136205 = 0.076707903527771
+
+--- Friction Exponent Conditions ---
+  delta=0.5, p_min=1.0: capped=True, uncapped=True
+  delta=0.5, p_min=1.5: capped=True, uncapped=True
+  delta=0.5, p_min=2.0: capped=False, uncapped=False
+  delta=1.0, p_min=1.5: capped=True, uncapped=True
+  delta=2.0, p_min=2.0: capped=True, uncapped=True
+
+--- Block Complexity Gap ---
+  (gamma=0.4, delta=0.95): multiblock_only
+  (gamma=0.4, delta=1.0): safe
+  (gamma=0.4, delta=1.05): inconclusive
+  (gamma=0.45, delta=0.95): multiblock_only
+  (gamma=0.45, delta=1.0): safe
+  (gamma=0.45, delta=1.05): inconclusive
+  (gamma=0.5, delta=0.95): inconclusive
+  (gamma=0.5, delta=1.0): safe
+  (gamma=0.5, delta=1.05): inconclusive
+
+--- Summary Table ---
+ gamma  delta  S_min_two_block  sparse_comb_cost          classification
+   0.3    0.5        -0.000750         -0.536484   two_block_manipulable
+   0.3    0.8         0.000005         -0.330805 sparse_comb_manipulable
+   0.3    1.0         0.000007          0.000000                    safe
+   0.3    1.2         0.000007          0.342017            inconclusive
+   0.3    1.5         0.000006          1.535861            inconclusive
+   0.4    0.5        -0.000004         -0.581737   two_block_manipulable
+   0.4    0.8         0.000014         -0.315780 sparse_comb_manipulable
+   0.4    1.0         0.000015          0.000000                    safe
+   0.4    1.2         0.000015          0.554223            inconclusive
+   0.4    1.5         0.000014          2.097942            inconclusive
+   0.5    0.5         0.000017         -0.635426 sparse_comb_manipulable
+   0.5    0.8         0.000030         -0.290713 sparse_comb_manipulable
+   0.5    1.0         0.000031          0.000000                    safe
+   0.5    1.2         0.000030          0.836916            inconclusive
+   0.5    1.5         0.000030          2.837763            inconclusive
+   0.6    0.5         0.000052         -0.698151 sparse_comb_manipulable
+   0.6    0.8         0.000062         -0.250835 sparse_comb_manipulable
+   0.6    1.0         0.000063          0.000000                    safe
+   0.6    1.2         0.000062          1.212431            inconclusive
+   0.6    1.5         0.000062          3.808825            inconclusive
+   0.7    0.5         0.000120         -0.759937 sparse_comb_manipulable
+   0.7    0.8         0.000125         -0.179567 sparse_comb_manipulable
+   0.7    1.0         0.000126          0.000000                    safe
+   0.7    1.2         0.000125          1.718945            inconclusive
+   0.7    1.5         0.000125          5.087635            inconclusive

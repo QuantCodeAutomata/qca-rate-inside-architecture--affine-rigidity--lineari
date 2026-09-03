@@ -1,0 +1,15 @@
+=== Experiment 3: Mixed Architecture ===
+
+--- Linear f: Complete Positivity Classification ---
+gamma=0.3, delta=1.0: safe
+gamma=0.5, delta=1.0: safe
+gamma=0.7, delta=1.0: safe
+
+--- Nonlinear f: Manipulation Witnesses ---
+gamma=0.5, delta=0.5: unsafe_nonlinear_f (negative_cost=-0.767664 (sparse_comb=-0.767664))
+gamma=0.5, delta=0.7: unsafe_nonlinear_f (negative_cost=-0.542641 (sparse_comb=-0.542641))
+gamma=0.3, delta=0.5: unsafe_nonlinear_f (negative_cost=-0.607745 (sparse_comb=-0.607745))
+gamma=0.7, delta=0.3: unsafe_nonlinear_f (negative_cost=-1.256333 (sparse_comb=-1.256333))
+
+--- Negative lambda (f=-x) ---
+lambda=-1, gamma=0.5, two-block: cost=-0.468087

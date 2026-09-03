@@ -1,0 +1,26 @@
+=== Experiment 4: Round-Trip vs All-Input Safety ===
+
+--- Exponential Kernel (vanishing tail): G(t)=exp(-t) ---
+  mass m = 0.3000, original_cost = 0.066745
+  storage_quotient = 0.000000 (should be 0)
+  R=2.0, L=2.0: total=0.085761, deviation=0.019016
+  R=2.0, L=5.0: total=0.066312, deviation=-0.000433
+  R=5.0, L=2.0: total=0.078460, deviation=0.011716
+  R=5.0, L=5.0: total=0.059047, deviation=-0.007698
+  R=10.0, L=2.0: total=0.080478, deviation=0.013734
+  R=10.0, L=5.0: total=0.046829, deviation=-0.019915
+  R=20.0, L=2.0: total=0.082403, deviation=0.015658
+  R=20.0, L=5.0: total=0.034734, deviation=-0.032011
+
+--- Permanent Kernel: G(t)=1+exp(-t) ---
+  mass m = 0.0000
+  mass m = 1.0000, original_cost = 0.861219
+  storage_quotient = F_h(g*m)/g = 0.500000 (expected 0.500000)
+  R=5.0, L=5.0: total=0.486023, deviation from (orig+sq)=-0.875196
+  R=5.0, L=10.0: total=0.402085, deviation from (orig+sq)=-0.959133
+  R=10.0, L=5.0: total=0.468523, deviation from (orig+sq)=-0.892695
+  R=10.0, L=10.0: total=0.385184, deviation from (orig+sq)=-0.976035
+  R=20.0, L=5.0: total=0.429232, deviation from (orig+sq)=-0.931987
+  R=20.0, L=10.0: total=0.349331, deviation from (orig+sq)=-1.011888
+
+Convergence plot saved to results/fig4_convergence.png

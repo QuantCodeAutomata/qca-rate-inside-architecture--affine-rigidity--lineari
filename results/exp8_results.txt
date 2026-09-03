@@ -1,0 +1,26 @@
+=== Experiment 8: Fixed Readouts and Vertical Reachability ===
+
+--- Graph Hull K_f and Vertical Section V_f ---
+  f_delta=0.5, B=1: V_f range = [-0.2071, 0.2071]
+  (V_f contains nonzero values: True)
+  f_linear, B=1: V_f range = [-0.0000, 0.0000]
+  (V_f ≈ {0}: True)
+
+--- Blindness: Dead-Zone vs Identity Readout ---
+  f_delta=0.5, h_dead_zone(c=0.3) vs h_identity:
+    cost_fixed = 0.298605
+    cost_universal = 0.479343
+    blind = False
+
+  Four-block schedule:
+    cost_fixed = 0.348092
+    cost_universal = 0.507698
+    blind = False
+
+--- Effect of Cap B on V_f ---
+  B=0.5: V_f = [-0.1464, 0.1464]
+  B=1.0: V_f = [-0.2071, 0.2071]
+  B=2.0: V_f = [-0.2929, 0.2929]
+
+--- Reachable State Estimate ---
+  D reachable range: [-0.6359, 1.2972]

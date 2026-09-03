@@ -1,0 +1,22 @@
+=== Experiment 2: State-Outside Architecture ===
+
+--- Complete Positivity Test: Fractional Kernels ---
+gamma=0.3: verdict=safe, energy_residual=0.0000
+  r_a mins: ['0.2104', '0.1998', '0.1244']
+  s_a mins: ['0.4653', '0.2890', '0.1592']
+gamma=0.5: verdict=safe, energy_residual=0.0000
+  r_a mins: ['0.1451', '0.1199', '0.0742']
+  s_a mins: ['0.0691', '0.0358', '0.0182']
+gamma=0.7: verdict=safe, energy_residual=0.0000
+  r_a mins: ['0.0878', '0.0650', '0.0397']
+  s_a mins: ['0.0020', '0.0010', '0.0005']
+
+--- Complete Positivity Test: Signed Kernel ---
+Signed kernel (a1=1,mu1=0.1,a2=-2,mu2=1): completely_positive=False
+  r_a mins: ['-0.4905', '-0.9811', '-1.9646']
+
+--- Witness Construction: Signed Kernel ---
+has_witness=True, cost=-0.6488676506628244
+
+--- Storage Identity: Exponential Kernel ---
+Storage identity residual (approx): 0.002269

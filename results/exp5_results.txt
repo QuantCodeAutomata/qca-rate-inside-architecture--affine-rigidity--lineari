@@ -1,0 +1,29 @@
+=== Experiment 5: LICM and Prony Kernels ===
+
+--- Two-Mode Classification Examples ---
+  [positive coefficients (safe)]: safe=True, reason=LICM_shift_safe
+  [negative M0 gate (unsafe)]: safe=False, reason=failed_identity_gate
+  [Example 6.8 kernel]: safe=True, reason=ell_nonneg_nonincreasing
+  [g<0 case]: safe=True, reason=LICM_shift_safe
+
+--- Example 6.8 Exact Analysis ---
+  A = 0.875000 (expected 0.875000)
+  b = 1.875000 (expected 1.875000)
+  M0 = 1.875000 (expected 1.875000)
+  M_infty = 0.750000 (expected 0.750000)
+  nu = 2.333333 (expected 2.333333)
+  mu1 = 2.089515, mu2 = 0.510485
+  ell(0+) = 0.213333 (expected 0.213333)
+  -ell'(0+) = 0.056889 (expected 0.056889)
+  Classification: safe=True
+
+--- Proposition 6.10: Three-Mode Signed Tail ---
+  Three-mode signed kernel: completely_positive=True
+  r_a mins: ['0.0830', '0.1261', '0.0643', '0.0199', '0.0058']
+
+--- Generating Figure 3 ---
+  Figure 3 saved to results/fig3_prony_two_mode.png
+
+--- Finite-Prony LP Hierarchy ---
+  Safe kernel LP feasible: False (expected False)
+  Unsafe kernel LP feasible: True (expected True)

@@ -1,0 +1,26 @@
+=== Experiment 7: Stable Fully Actuated Matrix Memory ===
+
+--- Examples 8.4-8.6 ---
+  example_8_4: A=I, B=I, h=identity (safe)
+    jacobian_asymmetry=0.000000, drift_pairing_min=0.500000
+    cost=0.933769
+    safe=True
+  example_8_5: A=I, B=I, h=(x2,-x1) (non-conservative, unsafe)
+    jacobian_asymmetry=2.828427, drift_pairing_min=0.000000
+    witness_cost=-1.570796
+    formula_C(tau=1)=-1.144652
+    safe=False
+  example_8_6: A=I, B=I, h=(x1^3,x2^3) (conservative nonlinear, safe)
+    jacobian_asymmetry=0.000000, drift_pairing_min=0.125000
+    cost=0.253224
+    safe=True
+
+--- Example 8.5 Formula Verification ---
+  tau=0.5: C_formula=-0.407500, C_negative=True
+  tau=1.0: C_formula=-1.144652, C_negative=True
+  tau=2.0: C_formula=-2.229242, C_negative=True
+
+--- Classification Tests ---
+  identity h (conservative, safe): asym=0.0000, pair_min=0.2500, safe=True
+  rotation h (non-conservative, unsafe): asym=2.8284, pair_min=0.0000, safe=False
+  cubic h (conservative, safe): asym=0.0000, pair_min=0.0337, safe=True
